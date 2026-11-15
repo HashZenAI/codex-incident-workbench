@@ -12,6 +12,8 @@ Keep private logs and credentials out of Git. Do not expose private model reason
 
 Use strict TypeScript and one root dependency manifest. Keep documentation concise. Run `npm run check` and `npm run build` for relevant changes. Update `docs/continuation.md` with actual observations and next tasks. Do not fabricate working integrations, CI results, or experimental findings.
 
+For frontend work, follow `docs/design-conventions.md`. Implemented HashZen tokens, styles and font roles take precedence over generic Vercel-inspired references. Keep all assets/dependencies local to this repository; never introduce a runtime dependency on the website. Preserve monochrome colors, spacing tokens, keyboard focus and reduced-motion behavior. Document application-specific conventions as new proposals, especially for forms, tables and navigation; the supplied reference is not a complete application component system.
+
 <!-- BEGIN:nextjs-agent-rules -->
 
 ## This is NOT the Next.js you know

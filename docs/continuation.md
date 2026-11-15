@@ -20,6 +20,12 @@ Local workbench shell, backend health, live connection readout, app-server stdio
 - Restricted tool execution cannot start app-server or bind local HTTP listeners on this machine. Local runtime verification succeeded with the authorized sandbox escalation.
 - Initial [GitHub Actions run](https://github.com/HashZenAI/codex-incident-workbench/actions/runs/43686634150) passed on a clean Linux checkout, including `npm ci`, all checks and the production build. The follow-up workflow pins Ubuntu 24.04 and current official action release tags to remove deprecated runtime warnings. Consult Actions for the latest commit's result.
 
+## Design alignment
+
+The frontend now follows the user-supplied HashZen design references. Implemented tokens/styles override the generic Vercel-inspired reference. Local CSS snapshots and the independently installed Figtree/Geist/Geist Mono packages remove any website runtime/build dependency. See [design conventions](design-conventions.md) for inherited decisions, implemented application conventions and unimplemented form/table/dialog proposals.
+
+Design alignment verification (2026-11-15): `npm run check` and the production build passed. Browser inspection confirmed black canvas, Geist body, Figtree headings at weight 450, Geist Mono labels, and inherited 2px keyboard focus with a 5px offset. Skip navigation reached the workbench and its connection control. Desktop (1440px), intermediate (835px) and mobile (390px) layouts were inspected; desktop/mobile checks found no horizontal document overflow and mobile action height was 48px. Reduced-motion CSS retains transition suppression and additionally disables animations. No runtime reduced-motion emulation or interactive light-theme test was performed; the supplied light-theme token override is retained without a theme toggle. No model turns were requested during this design change.
+
 ## Next milestone
 
 Choose model and per-run budget. Add an explicit disposable workspace and runtime policy. Start one genuine thread/turn, stream actual item/command events, support interruption and developer continuation, and handle approval requests with deny-path verification. Preserve privacy and separate application interpretations from raw observed events. Only then connect the demo service, Sentry and Linear.

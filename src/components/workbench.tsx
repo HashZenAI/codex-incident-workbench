@@ -11,7 +11,6 @@ import {
   Command,
   FlaskConical,
   GitPullRequest,
-  Hexagon,
   Layers3,
   LoaderCircle,
   Plug,
@@ -74,16 +73,16 @@ export function Workbench() {
   return (
     <div className="workbench">
       <aside className="sidebar">
-        <Link className="brand" href="/">
-          <Hexagon size={27} strokeWidth={2.2} />
-          <span>
-            HashZen<span className="brand-dot">.</span>
-          </span>
+        <Link className="brand" href="/" aria-label="HashZen workbench">
+          HashZen
         </Link>
         <div className="sidebar-label">RESEARCH WORKSPACE</div>
-        <div className="nav-active">
-          <Layers3 size={17} /> Incident workbench <span>01</span>
-        </div>
+        <nav aria-label="Workbench">
+          <Link className="nav-active" href="/" aria-current="page">
+            <Layers3 size={17} aria-hidden="true" /> Incident workbench{" "}
+            <span>01</span>
+          </Link>
+        </nav>
         <div className="sidebar-project">
           <span className="status-dot" /> Active experiment
         </div>
@@ -111,11 +110,11 @@ export function Workbench() {
             <strong>Incident workbench</strong>
           </div>
           <span className="local-badge">
-            <span className={`status-dot ${backend ? "green" : "muted"}`} />
+            <span className={`status-dot ${backend ? "online" : "offline"}`} />
             {backend ? "Local backend online" : "Connecting to backend"}
           </span>
         </header>
-        <main>
+        <main id="workbench-content" tabIndex={-1}>
           <div className="page-heading">
             <div>
               <div className="eyebrow">
@@ -235,7 +234,7 @@ export function Workbench() {
                   </div>
                   <span className="live-indicator">
                     <span
-                      className={`status-dot ${backend ? "green" : "muted"}`}
+                      className={`status-dot ${backend ? "online" : "offline"}`}
                     />
                     {backend ? "Live stream" : "Stream offline"}
                   </span>

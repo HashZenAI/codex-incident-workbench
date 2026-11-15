@@ -17,6 +17,7 @@ The only current app-server calls are `initialize`, `initialized`, and `account/
 ## Decisions
 
 - One package and lockfile. Next.js + React frontend; Fastify backend; Node 24; TypeScript. Tailwind is available; shadcn components are deferred until needed.
+- Frontend design inherits the supplied HashZen tokens, global styles and font roles through local copies and independently installed font packages. Application conventions and unimplemented form/table proposals are distinguished in [design conventions](design-conventions.md).
 - Separate backend lifecycle, rather than hosting Codex in a serverless request.
 - Stdio initially. Generate/check protocol types from the exact selected Codex CLI when expanding the API.
 - No database or durable trace format for the connection-only foundation.

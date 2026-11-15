@@ -48,6 +48,7 @@ Disconnect closes the owned Codex child process. Stop the dev processes with Ctr
 - `server/app.ts`: local HTTP endpoints and SSE.
 - `server/codex`: connection adapter, runtime lifecycle and protocol tests.
 - `docs/architecture.md`: boundaries and decisions.
+- `docs/design-conventions.md`: inherited HashZen design decisions and new application conventions/proposals.
 - `docs/continuation.md`: progress, verification and next work.
 
 The website and publishing repository, `HashZenAI/hashzen`, is outside this experiment. This repository has one root package manifest and lockfile, with no package workspaces.

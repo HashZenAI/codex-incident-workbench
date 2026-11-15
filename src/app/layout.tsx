@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { figtree, geist, geistMono } from "@/lib/fonts";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -11,8 +12,16 @@ export default function RootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en">
-      <body>{children}</body>
+    <html
+      lang="en"
+      className={`${figtree.variable} ${geist.variable} ${geistMono.variable}`}
+    >
+      <body>
+        <a className="skip-link" href="#workbench-content">
+          Skip to workbench
+        </a>
+        {children}
+      </body>
     </html>
   );
 }
