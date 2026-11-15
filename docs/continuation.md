@@ -18,7 +18,7 @@ Local workbench shell, backend health, live connection readout, app-server stdio
 - Browser verification through the Next.js proxy: backend online, real connection events streamed, connected readout, and clean disconnect all observed. The narrow viewport layout was visually inspected.
 - Runtime dependency audit: zero vulnerabilities. Full audit: 7 moderate advisories in the development-only ESLint/typescript-eslint dependency chain (minimatch GHSA-g3hv-75wg-m249). A non-breaking audit fix did not resolve them. ESLint 9.39.5 is retained for peer compatibility with Next.js's lint plugins; it is deprecated upstream. TypeScript is pinned to 6.0.3 because the current lint tooling rejects TypeScript 7. Revisit the lint toolchain as upstream compatibility fixes arrive; do not force incompatible dependency upgrades.
 - Restricted tool execution cannot start app-server or bind local HTTP listeners on this machine. Local runtime verification succeeded with the authorized sandbox escalation.
-- GitHub CI status is available on the repository's Actions page after push; do not equate local results with a remote result until checked.
+- Initial [GitHub Actions run](https://github.com/HashZenAI/codex-incident-workbench/actions/runs/43686634150) passed on a clean Linux checkout, including `npm ci`, all checks and the production build. The follow-up workflow pins Ubuntu 24.04 and current official action release tags to remove deprecated runtime warnings. Consult Actions for the latest commit's result.
 
 ## Next milestone
 
