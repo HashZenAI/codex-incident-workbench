@@ -26,6 +26,12 @@ The frontend now follows the user-supplied HashZen design references. Implemente
 
 Design alignment verification (2026-11-15): `npm run check` and the production build passed. Browser inspection confirmed black canvas, Geist body, Figtree headings at weight 450, Geist Mono labels, and inherited 2px keyboard focus with a 5px offset. Skip navigation reached the workbench and its connection control. Desktop (1440px), intermediate (835px) and mobile (390px) layouts were inspected; desktop/mobile checks found no horizontal document overflow and mobile action height was 48px. Reduced-motion CSS retains transition suppression and additionally disables animations. No runtime reduced-motion emulation or interactive light-theme test was performed; the supplied light-theme token override is retained without a theme toggle. No model turns were requested during this design change.
 
+## Latest interface revision
+
+The user requested a simpler, less verbose interface. Replaced the card layout with a flat, centered page: one heading/action, status, activity and collapsed connection details. Removed the permanent sidebar, milestone cards, marketing copy, integration placeholders and footer. Event descriptions are available through native disclosure rows. HashZen tokens, fonts, keyboard focus and reduced-motion rules remain intact. Backend behavior is unchanged.
+
+Verification: compact default and expanded connection metadata inspected; a genuine connect/disconnect produced four activity rows; keyboard expansion exposed an event description; inherited 2px/5px focus observed. Desktop 1440px and mobile 390px had no horizontal overflow; mobile action height remains 48px. No model turn was requested. Existing checks and the production build passed. Reused the developer's existing preview on port 3000; it was not stopped.
+
 ## Next milestone
 
 Choose model and per-run budget. Add an explicit disposable workspace and runtime policy. Start one genuine thread/turn, stream actual item/command events, support interruption and developer continuation, and handle approval requests with deny-path verification. Preserve privacy and separate application interpretations from raw observed events. Only then connect the demo service, Sentry and Linear.
