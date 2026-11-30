@@ -32,6 +32,10 @@ The user requested a simpler, less verbose interface. Replaced the card layout w
 
 Verification: compact default and expanded connection metadata inspected; a genuine connect/disconnect produced four activity rows; keyboard expansion exposed an event description; inherited 2px/5px focus observed. Desktop 1440px and mobile 390px had no horizontal overflow; mobile action height remains 48px. No model turn was requested. Existing checks and the production build passed. Reused the developer's existing preview on port 3000; it was not stopped.
 
+## Website link (2026-11-30)
+
+The README introduction links to [HashZen](https://www.hashzen.in/), the canonical website. The GitHub organization and repository About panels also point to that URL. Reviewed the Markdown backlink and confirmed the repository homepage setting. Application checks were not rerun for this documentation-only update.
+
 ## Next milestone
 
 Choose model and per-run budget. Add an explicit disposable workspace and runtime policy. Start one genuine thread/turn, stream actual item/command events, support interruption and developer continuation, and handle approval requests with deny-path verification. Preserve privacy and separate application interpretations from raw observed events. Only then connect the demo service, Sentry and Linear.
