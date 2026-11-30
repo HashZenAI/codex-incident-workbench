@@ -1,6 +1,6 @@
 # Codex Incident Workbench
 
-An independent HashZen experiment exploring how the existing Codex harness can power a developer-controlled bug investigation workflow, and what application support it needs.
+An independent [HashZen](https://www.hashzen.in/) experiment exploring how the existing Codex harness can power a developer-controlled bug investigation workflow, and what application support it needs.
 
 ## Current milestone
 
